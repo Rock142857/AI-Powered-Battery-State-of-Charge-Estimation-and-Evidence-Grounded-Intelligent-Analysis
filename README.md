@@ -6,7 +6,7 @@ Final topic:AI-Powered Battery State of Charge Estimation and Evidence-Grounded 
 
 - [Final Research Report (PDF)](Battery SOC forecast_report _V03.pdf)
 - [Final Presentation (PPTX)](Last project_Battery SOC forecast_report _V03.pptx)
-- [Prerecorded Presentation Video](https://youtu.be/lfQ73eaNYac)
+- [Prerecorded Presentation Video](https://youtu.be/lfQ73eaNYac) https://youtu.be/lfQ73eaNYac
 - [Interactive AI Demo](AI-Powered Battery State of Charge Estimation and Evidence-Grounded Intelligent Analysis_Demo.html)
 
 "Battery SOC forecast_report" and "AI-Powered Battery State of Charge Estimation and Evidence-Grounded Intelligent Analysis" refer to the same report; "Battery SOC forecast" is simply the abbreviated title.
